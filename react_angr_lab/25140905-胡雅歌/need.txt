@@ -1,0 +1,17 @@
+Need these tools/dependencies if local execution cannot install automatically:
+
+1. angr
+   Install: python -m pip install angr
+   Project: https://github.com/angr/angr
+
+2. openai
+   Install: python -m pip install openai
+   Project: https://github.com/openai/openai-python
+
+3. langchain-core
+   Install: python -m pip install langchain-core
+   Project: https://github.com/langchain-ai/langchain
+
+4. C compiler
+   Windows option: install MinGW-w64 or LLVM/Clang.
+   LLVM: https://releases.llvm.org/

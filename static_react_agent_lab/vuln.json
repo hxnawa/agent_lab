@@ -1,0 +1,5 @@
+{
+  "vuln_type": "stack_buffer_overflow",
+  "location": "Sink: __strcpy_chk at 0x401382 in main at 0x401264; dest=RSP (16 bytes), src=RSP+0x20 (user input up to 100 chars)",
+  "cause": "User-controlled stdin input (up to 100 chars via fgets) is copied via __strcpy_chk to a 16-byte stack buffer at RSP without adequate size enforcement; the length check allows 100 chars but dest is only 16 bytes, and no stack canary is present."
+}
